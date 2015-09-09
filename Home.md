@@ -1,5 +1,8 @@
 # Welcome to the Weird Science wiki!
 
+Javadocs here: http://zettabyte.ws/zettalib/javadoc/
+(although they might not be up to date)
+
 Most of the content in this wiki will be part of a separate library eventually, although I'm not quite sure what it will be called. There's already a mod called "ZettaIndustries" so "ZettaLib" might confuse the hell out of people. "FerretLib" might make people think we're furries and/or secretly Kihira and/or secretly Caigan.
 
 Whatever we call it, a re-organization of the code is pending.
